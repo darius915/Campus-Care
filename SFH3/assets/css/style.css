@@ -1,0 +1,52 @@
+/* style.css */
+
+/* Body background */
+body {
+  background-color: #f8f9fa;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: #003366; /* Kabarak blue */
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+.nav-link {
+  color: #fff !important;
+}
+
+/* Card styling */
+.card {
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h5 {
+  font-weight: 600;
+  color: #555;
+}
+
+.card h3 {
+  font-weight: bold;
+}
+
+/* Footer styling */
+footer {
+  background-color: #6c757d; /* Gray footer */
+  color: #fff;
+  padding: 20px 0;
+  margin-top: auto;
+  text-align: center;
+}
